@@ -11,7 +11,6 @@ export class Color extends Component {
   changeColor=(event)=>{
     const main1=document.getElementById("main1");
     main1.style.backgroundColor=this.props[event.target.id];
-    console.log(this.props[event.target.id]);
     this.setState({toggle:false});
 }
 
@@ -49,7 +48,7 @@ handleClick=()=>{
             
           ) :  <div></div>}
 
-          <button onClick={this.handleClick}>Show Color Pallete</button>
+          <button onClick={this.handleClick}>Show Color Palette</button>
         </div>
     );
   }
